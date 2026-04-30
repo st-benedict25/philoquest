@@ -131,7 +131,7 @@ function calcMaxRounds(lastScore, intensity, level) {
 
 // ── ONBOARDING ──
 const OB = [
-  { id: 'welcome',    title: 'Welcome to PhiloQuest',  sub: 'The thinking person\'s arena. We challenge your reasoning across every field of knowledge. Every field, Every assumption, and Every certainty Questioned. Let's set up your profile.' },
+  { id: 'welcome',    title: 'Welcome to PhiloQuest',  sub: 'The thinking person\'s arena. We challenge your reasoning across every field of knowledge. Every field, Every assumption, and Every certainty Questioned. Let us set up your profile.' },
   { id: 'profession', title: 'What do you do?',        sub: 'Your background shapes how the Arena challenges you. Your profession will be used against you, in the best way possible.' },
   { id: 'fields',     title: 'Choose your fields',     sub: 'Pick the domains you want to be challenged in. The Arena will rotate through them, including surprise combinations.' },
   { id: 'ready',      title: 'You are ready.',         sub: '' }
